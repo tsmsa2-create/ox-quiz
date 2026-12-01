@@ -3,7 +3,7 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>환자 안전 및 퇴원 후 관리 O/X 퀴즈</title>
+    <title>퇴원 후 진통제 안전 사용 O/X 퀴즈</title>
     <!-- Tailwind CSS CDN -->
     <script src="https://cdn.tailwindcss.com"></script>
     <!-- QRCode.js CDN (실시간 QR코드 생성용) -->
@@ -76,7 +76,7 @@
                 </div>
                 <div>
                     <span class="text-xs font-bold text-mint-600 tracking-wider uppercase block">환자 안전 교육</span>
-                    <h1 class="text-base sm:text-lg font-bold text-slate-800 leading-tight">퇴원 후 건강관리 퀴즈</h1>
+                    <h1 class="text-base sm:text-lg font-bold text-slate-800 leading-tight">퇴원 후 통증관리 퀴즈</h1>
                 </div>
             </div>
 
@@ -109,20 +109,20 @@
             </span>
 
             <h2 class="text-2xl sm:text-4xl font-black text-slate-900 leading-snug mb-4">
-                환자 안전 및<br class="sm:hidden"> 퇴원 후 관리 O/X 퀴즈
+                퇴원 후 진통제<br class="sm:hidden"> 안전 사용 O/X 퀴즈
             </h2>
 
             <p class="text-base sm:text-lg text-slate-600 leading-relaxed mb-8 max-w-lg mx-auto">
-                안전한 회복과 감염 예방을 위해 꼭 알아야 할 핵심 수칙입니다.<br>
+                안전한 통증 관리를 위해 꼭 알아야 할 핵심 수칙입니다.<br>
                 문제를 읽고 맞으면 <strong class="text-medical-600 font-bold">O (그렇다)</strong>, 틀리면 <strong class="text-rose-600 font-bold">X (아니다)</strong>를 눌러주세요.
             </p>
 
             <!-- 주요 교육 주제 요약 뱃지 -->
             <div class="grid grid-cols-2 sm:grid-cols-4 gap-2.5 mb-8 text-sm font-semibold text-slate-700">
-                <div class="bg-slate-50 rounded-2xl p-3 border border-slate-100">🧼 올바른 손위생</div>
-                <div class="bg-slate-50 rounded-2xl p-3 border border-slate-100">💉 주사부위 관찰</div>
-                <div class="bg-slate-50 rounded-2xl p-3 border border-slate-100">🩺 시술 후 증상</div>
-                <div class="bg-slate-50 rounded-2xl p-3 border border-slate-100">💊 항생제 복용법</div>
+                <div class="bg-slate-50 rounded-2xl p-3 border border-slate-100">💊 진통제 복용법</div>
+                <div class="bg-slate-50 rounded-2xl p-3 border border-slate-100">🩹 패치 사용 주의</div>
+                <div class="bg-slate-50 rounded-2xl p-3 border border-slate-100">📝 통증 기록·이완</div>
+                <div class="bg-slate-50 rounded-2xl p-3 border border-slate-100">🚨 위험 증상 대처</div>
             </div>
 
             <button onclick="startQuiz()" 
@@ -274,8 +274,8 @@
 
     <!-- 하단 푸터 -->
     <footer class="bg-white border-t border-slate-200/80 py-6 px-4 text-center text-slate-500 text-sm">
-        <p class="font-medium text-slate-600 mb-1">환자 안전 및 퇴원 후 자가관리 교육 프로그램</p>
-        <p class="text-xs">응급 증상 발생 시 지체하지 마시고 담당 진료과나 응급실로 연락하시기 바랍니다.</p>
+        <p class="font-medium text-slate-600 mb-1">퇴원 후 통증관리 환자 교육 프로그램</p>
+        <p class="text-xs">깨우기 어렵거나 호흡이 느려지면 즉시 119에 연락하세요. 그 밖의 이상 증상은 담당 진료과나 응급실에 알려주세요.</p>
     </footer>
 
     <!-- 교육자 및 환자용 QR코드 공유 모달 -->
@@ -328,68 +328,68 @@
 
     <script>
         // ==========================================
-        // 1. 환자 교육용 O/X 퀴즈 데이터 (총 10문제)
+        // 1. 진통제 안전 교육 O/X 퀴즈 데이터 (총 10문제)
         // ==========================================
         const quizData = [
             {
                 id: 1,
-                question: "손에 눈에 보이는 오염이 있으면 알코올 손소독제만 사용하는 것보다 비누와 흐르는 물로 손을 씻는 것이 적절하다.",
+                question: "퇴원 후 펜타닐 패치를 제거하고 경구 진통제로 전환할 때는 통증이 다시 생길까 걱정되더라도, 패치 제거 시점과 첫 경구약 복용 시점을 의료진의 안내에 따라야 한다.",
                 answer: "O",
-                explanation: "눈에 보이는 오염이 있는 경우 비누와 흐르는 물로 손위생을 시행합니다."
+                explanation: "패치 제거 후에도 약효가 일정 시간 지속될 수 있으므로 전환 시점을 임의로 결정하면 안 된다."
             },
             {
                 id: 2,
-                question: "정맥주사 부위를 보호하기 위해 일회용 장갑을 착용했다면 손위생은 생략해도 된다.",
+                question: "통증 재발이 걱정된다면 기존에 사용하던 펜타닐 패치를 다시 붙이면서 처방된 경구 진통제를 함께 복용해도 된다.",
                 answer: "X",
-                explanation: "장갑은 손위생을 대체할 수 없으며, 장갑 착용 전후에도 손위생이 필요합니다."
+                explanation: "패치와 경구 진통제를 임의로 병용하면 오피오이드 과다 투여와 호흡억제 위험이 증가할 수 있다."
             },
             {
                 id: 3,
-                question: "주사 부위에 발적이나 부종, 열감이 나타났지만 발열이 없다면 감염 가능성이 낮으므로 다음 회진 때 이야기해도 된다.",
+                question: "퇴원 시 울트라셋 ER semi 325/37.5mg을 12시간 간격으로 처방받았다면, 통증이 심한 날에는 복용 간격을 6시간으로 줄여도 된다.",
                 answer: "X",
-                explanation: "발열이 없어도 주사 부위의 발적, 부종, 열감은 감염 징후일 수 있으므로 즉시 의료진에게 알려야 합니다."
+                explanation: "통증이 심해도 임의로 복용 간격을 줄이거나 용량을 늘려서는 안 된다. 통증이 조절되지 않으면 의료진에게 알려야 한다."
             },
             {
                 id: 4,
-                question: "퇴원 후 오한이 발생했지만 체온이 정상이라면 감염과 관련이 없다고 판단해도 된다.",
-                answer: "X",
-                explanation: "오한은 발열이 동반되지 않아도 감염의 초기 증상일 수 있습니다."
+                question: "울트라셋에는 아세트아미노펜 성분이 포함되어 있으므로, 타이레놀이나 일부 감기약을 추가로 복용하기 전에는 성분 중복 여부를 확인해야 한다.",
+                answer: "O",
+                explanation: "아세트아미노펜 성분이 중복되면 과량 복용으로 간 손상 위험이 증가할 수 있다."
             },
             {
                 id: 5,
-                question: "내시경 시술 후 복통이 점점 심해지고 등 쪽으로 통증이 뻗치면서 구토가 동반된다면 일반적인 시술 후 불편감으로 생각하고 진통제만 복용하면 된다.",
+                question: "펜타닐 패치를 붙인 상태에서 통증 완화를 위해 핫팩이나 전기장판을 사용해도 약물 흡수에는 영향을 주지 않는다.",
                 answer: "X",
-                explanation: "심해지는 복통과 등으로 방사되는 통증, 구토는 시술 후 췌장염 등의 합병증 가능성을 고려해야 하므로 즉시 의료진의 진료를 받아야 합니다."
+                explanation: "열에 노출되면 펜타닐 흡수가 증가하여 심각한 호흡억제 등 부작용이 발생할 수 있다."
             },
             {
                 id: 6,
-                question: "발열이나 복통이 없더라도 눈과 피부가 노랗게 변하거나 소변 색이 진해지는 황달 관련 증상이 나타나면 의료진에게 알려야 한다.",
-                answer: "O",
-                explanation: "황달과 진한 소변은 담즙 배출 장애 등의 이상 징후일 수 있으므로 의료진에게 알려야 합니다."
+                question: "진통제 복용 후 졸림이나 어지러움이 발생하더라도 정신이 또렷하다면 운전이나 혼자 외출하는 것은 괜찮다.",
+                answer: "X",
+                explanation: "졸림과 어지러움은 낙상 및 사고 위험을 높이므로 운전과 위험한 활동을 피해야 한다."
             },
             {
                 id: 7,
-                question: "담도와 췌관에 삽입된 내부 스텐트는 몸 밖으로 노출되지 않으므로 환자가 직접 관리하거나 조작할 필요는 없지만, 증상이 없어도 정기적인 외래 추적관찰이 필요하다.",
+                question: "통증을 기록할 때는 NRS 점수뿐 아니라 통증이 시작된 시간, 위치, 지속시간, 약 복용 후 변화도 함께 기록하는 것이 도움이 된다.",
                 answer: "O",
-                explanation: "내부 스텐트는 의료진의 계획에 따라 유지·교체·제거 여부를 확인해야 하므로 정기 외래 방문이 필수적입니다."
+                explanation: "통증 양상과 약물 반응을 함께 기록하면 치료 효과 평가와 진통제 조절에 도움이 된다."
             },
             {
                 id: 8,
-                question: "항생제를 복용한 후 복통과 발열이 사라졌다면 처방된 복용 기간이 남아 있어도 임의로 중단해도 된다.",
+                question: "복통이 평소보다 심해지고 발열이나 오한, 반복적인 구토 또는 황달이 동반되더라도 다음 외래 진료일까지 기다려도 된다.",
                 answer: "X",
-                explanation: "증상이 호전되어도 항생제는 내성 방지와 완전한 치료를 위해 처방된 기간과 용법에 따라 끝까지 복용해야 합니다."
+                explanation: "췌장 및 담도계 합병증 가능성이 있으므로 외래일까지 기다리지 말고 의료기관에 연락해야 한다."
             },
             {
                 id: 9,
-                question: "항생제 복용 시간을 놓쳤다면 다음 복용 시간에 놓친 약까지 합쳐 두 배로 복용하는 것이 좋다.",
-                answer: "X",
-                explanation: "놓친 약을 임의로 두 배 복용하지 말고 처방 지침에 따라 복용해야 합니다."
+                question: "통증이 재발하여 불안해질 때 복식호흡과 이완요법을 활용하면 긴장을 완화하는 데 도움이 되지만, 통증이 지속되면 의료진에게 알려야 한다.",
+                answer: "O",
+                explanation: "복식호흡은 불안과 긴장을 줄이는 보조적 방법이며, 약물치료를 대신하지 않는다."
             },
             {
                 id: 10,
-                question: "퇴원 후 38℃ 이상의 발열과 오한이 발생했다면 다음 외래 예약일이 가까워도 기다리지 말고 병원에 연락해야 한다.",
-                answer: "O",
-                explanation: "발열과 오한은 감염 악화 가능성이 있으므로 정기 외래일까지 기다리지 않고 즉시 의료기관에 연락해야 합니다."
+                question: "진통제 복용 후 깨우기 어렵거나 호흡이 평소보다 느려지는 증상이 나타나면 흔한 졸음이라고 생각하고 휴식을 취하면 된다.",
+                answer: "X",
+                explanation: "심한 진정과 호흡 저하는 오피오이드 관련 응급 이상반응일 수 있으므로 즉시 119에 도움을 요청하거나 응급진료를 받아야 한다."
             }
         ];
 
@@ -556,7 +556,7 @@
                 encBox.className = "my-6 p-5 sm:p-6 rounded-2xl bg-emerald-50 border border-emerald-200";
                 encTitle.className = "text-xl sm:text-2xl font-black text-emerald-800 mb-1.5";
                 encTitle.textContent = "🎉 훌륭합니다! 완벽하게 이해하셨네요.";
-                encDesc.textContent = "퇴원 후 건강 관리와 감염 예방 수칙을 정확히 숙지하고 계십니다. 지금처럼 안전하게 건강을 관리해주세요!";
+                encDesc.textContent = "퇴원 후 진통제 사용과 통증 관리 수칙을 잘 알고 계십니다. 지금처럼 안전하게 관리해주세요!";
             } else if (correctCount >= 6) {
                 encBox.className = "my-6 p-5 sm:p-6 rounded-2xl bg-medical-50 border border-medical-200";
                 encTitle.className = "text-xl sm:text-2xl font-black text-medical-800 mb-1.5";
@@ -566,7 +566,7 @@
                 encBox.className = "my-6 p-5 sm:p-6 rounded-2xl bg-amber-50 border border-amber-200";
                 encTitle.className = "text-xl sm:text-2xl font-black text-amber-900 mb-1.5";
                 encTitle.textContent = "💡 안전한 회복을 위해 꼭 다시 확인해주세요!";
-                encDesc.textContent = "퇴원 후 감염 예방과 응급 증상 대처는 매우 중요합니다. 아래 10가지 핵심 해설을 차근차근 읽어보시고 다시 풀어보세요.";
+                encDesc.textContent = "퇴원 후 진통제 안전 사용과 응급 증상 대처는 매우 중요합니다. 아래 10가지 핵심 해설을 차근차근 읽어보시고 다시 풀어보세요.";
             }
 
             // 전체 10문제 요약 리스트 생성
